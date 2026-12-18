@@ -1,0 +1,48 @@
+{
+  "A1001": {
+    "customer": "Sara Ahmed",
+    "items": [{"product": "Wireless Mouse", "qty": 2, "unit_price": 15.5}],
+    "total": 31.0,
+    "currency": "USD",
+    "status": "delivered",
+    "delivery_date": "2026-11-28"
+  },
+  "A1002": {
+    "customer": "Omar Hassan",
+    "items": [
+      {"product": "Mechanical Keyboard", "qty": 1, "unit_price": 79.99},
+      {"product": "USB-C Cable", "qty": 3, "unit_price": 6.0}
+    ],
+    "total": 97.99,
+    "currency": "USD",
+    "status": "shipped",
+    "delivery_date": "2026-12-14"
+  },
+  "A1003": {
+    "customer": "Mona Khaled",
+    "items": [{"product": "27-inch Monitor", "qty": 1, "unit_price": 219.0}],
+    "total": 219.0,
+    "currency": "USD",
+    "status": "processing",
+    "delivery_date": "2026-12-20"
+  },
+  "A1004": {
+    "customer": "Youssef Ali",
+    "items": [{"product": "Laptop Stand", "qty": 1, "unit_price": 34.9}],
+    "total": 34.9,
+    "currency": "USD",
+    "status": "cancelled",
+    "delivery_date": null
+  },
+  "A1005": {
+    "customer": "Nour Ibrahim",
+    "items": [
+      {"product": "Noise-Cancelling Headphones", "qty": 1, "unit_price": 149.0},
+      {"product": "Headphone Case", "qty": 1, "unit_price": 12.0}
+    ],
+    "total": 161.0,
+    "currency": "USD",
+    "status": "shipped",
+    "delivery_date": "2026-12-13"
+  }
+}
